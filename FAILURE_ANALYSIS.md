@@ -1,14 +1,14 @@
 # CI Failure Analysis
 
 **Workflow:** CI Tests
-**Run Number:** 1
-**Commit:** d02d0b841d940a4478945e8349cec4f672c7adf2
-**Branch:** main
-**Failure Time:** 2025-09-07T18:12:27.281Z
+**Run Number:** 65
+**Commit:** bc14b42afa5b72e0b0f341b4f0b9062d9f56dcdb
+**Branch:** fix/ci-go-npm-base-tag
+**Failure Time:** 2026-12-11T08:52:36.546Z
 
 ## Failed Jobs Analysis
 
-### Job: docker-tests (ci-npm)
+### Job: test-dependent-images (ci-go)
 **Failed Steps:**
 - Test Docker build (concluded: failure)
 
