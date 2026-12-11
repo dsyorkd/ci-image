@@ -4,6 +4,8 @@ FROM golang:1.25-bookworm AS go-builder
 # Set environment variables for Go
 ENV GOOS=linux
 ENV CGO_ENABLED=0
+# Let go install fetch a newer Go toolchain when a tool needs one (the golang image defaults to local)
+ENV GOTOOLCHAIN=auto
 
 # Update packages and install security updates
 RUN apt-get update && \
