@@ -29,7 +29,7 @@ RUN go install golang.org/x/tools/cmd/goimports@latest
 RUN go install golang.org/x/vuln/cmd/govulncheck@latest
 RUN go install github.com/google/osv-scanner/cmd/osv-scanner@latest
 RUN go install github.com/anchore/syft/cmd/syft@latest
-RUN go install github.com/securecodewarrior/gosec/v2/cmd/gosec@latest
+RUN go install github.com/securego/gosec/v2/cmd/gosec@latest
 RUN go install honnef.co/go/tools/cmd/staticcheck@latest
 
 # Stage 2: Node.js builder for installing npm global tools
