@@ -64,7 +64,7 @@ RUN npm install -g \
     npm audit fix --force || true
 
 # Stage 3: Final ci-go-npm image extending ci-base
-FROM ghcr.io/dsyorkd/ci-image/ci-base:v2.0
+FROM ghcr.io/dsyorkd/ci-image/ci-base:v1.0
 
 # Architecture argument for multi-platform builds
 ARG TARGETARCH
