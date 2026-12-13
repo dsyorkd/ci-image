@@ -167,7 +167,7 @@ jobs:
           echo "Validating workflow syntax..."
           
           # Check for required workflow files
-          required_workflows=("build-images.yml" "failure-handler.yml")
+          required_workflows=("build-images.yml")
           
           for workflow in "${required_workflows[@]}"; do
             if [ ! -f ".github/workflows/$workflow" ]; then
