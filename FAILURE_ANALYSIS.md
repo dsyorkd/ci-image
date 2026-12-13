@@ -1,16 +1,16 @@
 # CI Failure Analysis
 
 **Workflow:** CI Tests
-**Run Number:** 1
-**Commit:** d02d0b841d940a4478945e8349cec4f672c7adf2
-**Branch:** main
-**Failure Time:** 2025-09-07T18:12:27.281Z
+**Run Number:** 70
+**Commit:** e04d80bbe1bc726fae0927fb82df86d37c30be9e
+**Branch:** claude/project-thread-yzpy1b
+**Failure Time:** 2026-12-13T04:45:59.188Z
 
 ## Failed Jobs Analysis
 
-### Job: docker-tests (ci-npm)
+### Job: validate-workflows
 **Failed Steps:**
-- Test Docker build (concluded: failure)
+- Validate GitHub Actions workflows (concluded: failure)
 
 **Suggested Fixes:**
 - Review test dependencies and environment setup
