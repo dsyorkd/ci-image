@@ -4,6 +4,8 @@ FROM golang:1.25-bookworm AS go-builder
 # Set environment variables for Go
 ENV GOOS=linux
 ENV CGO_ENABLED=0
+# Let go install fetch a newer Go toolchain when a tool needs one (the golang image defaults to local)
+ENV GOTOOLCHAIN=auto
 
 # Install Protocol Buffer compiler tools for Go
 RUN go install google.golang.org/protobuf/cmd/protoc-gen-go@latest

@@ -4,6 +4,8 @@ FROM golang:1.25-bookworm AS go-builder
 # Set environment variables for Go
 ENV GOOS=linux
 ENV CGO_ENABLED=0
+# Let go install fetch a newer Go toolchain when a tool needs one (the golang image defaults to local)
+ENV GOTOOLCHAIN=auto
 
 # Update packages and install security updates
 RUN apt-get update && \
@@ -27,7 +29,7 @@ RUN go install golang.org/x/tools/cmd/goimports@latest
 RUN go install golang.org/x/vuln/cmd/govulncheck@latest
 RUN go install github.com/google/osv-scanner/cmd/osv-scanner@latest
 RUN go install github.com/anchore/syft/cmd/syft@latest
-RUN go install github.com/securecodewarrior/gosec/v2/cmd/gosec@latest
+RUN go install github.com/securego/gosec/v2/cmd/gosec@latest
 RUN go install honnef.co/go/tools/cmd/staticcheck@latest
 
 # Stage 2: Node.js builder for installing npm global tools
@@ -64,7 +66,7 @@ RUN npm install -g \
     npm audit fix --force || true
 
 # Stage 3: Final ci-go-npm image extending ci-base
-FROM ghcr.io/dsyorkd/ci-image/ci-base:v2.0
+FROM ghcr.io/dsyorkd/ci-image/ci-base:v1.0
 
 # Architecture argument for multi-platform builds
 ARG TARGETARCH
