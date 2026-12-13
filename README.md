@@ -160,8 +160,7 @@ ci-image/
 ├── .github/workflows/
 │   ├── build-images.yml           # Multi-arch build and publish pipeline
 │   ├── ci-tests.yml               # Comprehensive testing of all images
-│   ├── security-scan.yml          # Vulnerability and security scanning
-│   └── failure-handler.yml        # Automated failure detection and PR creation
+│   └── security-scan.yml          # Vulnerability and security scanning
 ├── Makefile                       # Development, build, and test targets
 ├── LICENSE                        # MIT license
 └── .taskmaster/                   # Task management system

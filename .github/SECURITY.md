@@ -49,7 +49,6 @@ The failure handling system supports the latest version of this repository. Secu
 
 | Component | Supported |
 |-----------|-----------|
-| failure-handler.yml | ✅ Latest |
 | ci-tests.yml | ✅ Latest |
 | security-scan.yml | ✅ Latest |
 
