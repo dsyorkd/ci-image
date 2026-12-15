@@ -1,4 +1,4 @@
-FROM alpine:3.22
+FROM alpine:3.25
 
 # Install security scanning tools
 RUN apk add --no-cache \
